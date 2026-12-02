@@ -1,0 +1,1465 @@
+[
+  {
+    "Num": 1,
+    "Nom": "AQ",
+    "Strate": "Q",
+    "Grappe": "G14",
+    "Y": 1903.0
+  },
+  {
+    "Num": 2,
+    "Nom": "BQ",
+    "Strate": "Q",
+    "Grappe": "G10",
+    "Y": 3387.0
+  },
+  {
+    "Num": 3,
+    "Nom": "CQ",
+    "Strate": "Q",
+    "Grappe": "G14",
+    "Y": 235.0
+  },
+  {
+    "Num": 4,
+    "Nom": "DQ",
+    "Strate": "Q",
+    "Grappe": "G11",
+    "Y": 1180.0
+  },
+  {
+    "Num": 5,
+    "Nom": "EQ",
+    "Strate": "Q",
+    "Grappe": "G14",
+    "Y": 217.0
+  },
+  {
+    "Num": 6,
+    "Nom": "FQ",
+    "Strate": "Q",
+    "Grappe": "G11",
+    "Y": 387.0
+  },
+  {
+    "Num": 7,
+    "Nom": "GQ",
+    "Strate": "Q",
+    "Grappe": "G14",
+    "Y": 760.0
+  },
+  {
+    "Num": 8,
+    "Nom": "HQ",
+    "Strate": "Q",
+    "Grappe": "G11",
+    "Y": 647.0
+  },
+  {
+    "Num": 9,
+    "Nom": "IQ",
+    "Strate": "Q",
+    "Grappe": "G14",
+    "Y": 1189.0
+  },
+  {
+    "Num": 10,
+    "Nom": "JQ",
+    "Strate": "Q",
+    "Grappe": "G13",
+    "Y": 774.0
+  },
+  {
+    "Num": 11,
+    "Nom": "KQ",
+    "Strate": "Q",
+    "Grappe": "G10",
+    "Y": 2021.0
+  },
+  {
+    "Num": 12,
+    "Nom": "LQ",
+    "Strate": "Q",
+    "Grappe": "G14",
+    "Y": 1474.0
+  },
+  {
+    "Num": 13,
+    "Nom": "MQ",
+    "Strate": "Q",
+    "Grappe": "G14",
+    "Y": 324.0
+  },
+  {
+    "Num": 14,
+    "Nom": "NQ",
+    "Strate": "Q",
+    "Grappe": "G10",
+    "Y": 628.0
+  },
+  {
+    "Num": 15,
+    "Nom": "OQ",
+    "Strate": "Q",
+    "Grappe": "G10",
+    "Y": 1495.0
+  },
+  {
+    "Num": 16,
+    "Nom": "PQ",
+    "Strate": "Q",
+    "Grappe": "G10",
+    "Y": 1806.0
+  },
+  {
+    "Num": 17,
+    "Nom": "QQ",
+    "Strate": "Q",
+    "Grappe": "G10",
+    "Y": 2000.0
+  },
+  {
+    "Num": 18,
+    "Nom": "RQ",
+    "Strate": "Q",
+    "Grappe": "G13",
+    "Y": 2290.0
+  },
+  {
+    "Num": 19,
+    "Nom": "SQ",
+    "Strate": "Q",
+    "Grappe": "G13",
+    "Y": 1212.0
+  },
+  {
+    "Num": 20,
+    "Nom": "TQ",
+    "Strate": "Q",
+    "Grappe": "G11",
+    "Y": 1981.0
+  },
+  {
+    "Num": 21,
+    "Nom": "UQ",
+    "Strate": "Q",
+    "Grappe": "G13",
+    "Y": 3369.0
+  },
+  {
+    "Num": 22,
+    "Nom": "VQ",
+    "Strate": "Q",
+    "Grappe": "G10",
+    "Y": 1899.0
+  },
+  {
+    "Num": 23,
+    "Nom": "WQ",
+    "Strate": "Q",
+    "Grappe": "G14",
+    "Y": 3630.0
+  },
+  {
+    "Num": 24,
+    "Nom": "XQ",
+    "Strate": "Q",
+    "Grappe": "G14",
+    "Y": 6693.0
+  },
+  {
+    "Num": 25,
+    "Nom": "YQ",
+    "Strate": "Q",
+    "Grappe": "G14",
+    "Y": 1802.0
+  },
+  {
+    "Num": 26,
+    "Nom": "ZQ",
+    "Strate": "Q",
+    "Grappe": "G14",
+    "Y": 1753.0
+  },
+  {
+    "Num": 27,
+    "Nom": "AAQ",
+    "Strate": "Q",
+    "Grappe": "G10",
+    "Y": 2173.0
+  },
+  {
+    "Num": 28,
+    "Nom": "ABQ",
+    "Strate": "Q",
+    "Grappe": "G11",
+    "Y": 1018.0
+  },
+  {
+    "Num": 29,
+    "Nom": "ACQ",
+    "Strate": "Q",
+    "Grappe": "G10",
+    "Y": 4008.0
+  },
+  {
+    "Num": 30,
+    "Nom": "ADQ",
+    "Strate": "Q",
+    "Grappe": "G14",
+    "Y": 975.0
+  },
+  {
+    "Num": 31,
+    "Nom": "AEQ",
+    "Strate": "Q",
+    "Grappe": "G11",
+    "Y": 1777.0
+  },
+  {
+    "Num": 32,
+    "Nom": "AFQ",
+    "Strate": "Q",
+    "Grappe": "G14",
+    "Y": 2658.0
+  },
+  {
+    "Num": 33,
+    "Nom": "AGQ",
+    "Strate": "Q",
+    "Grappe": "G14",
+    "Y": 1910.0
+  },
+  {
+    "Num": 34,
+    "Nom": "AHQ",
+    "Strate": "Q",
+    "Grappe": "G12",
+    "Y": 2923.0
+  },
+  {
+    "Num": 35,
+    "Nom": "AIQ",
+    "Strate": "Q",
+    "Grappe": "G11",
+    "Y": 2673.0
+  },
+  {
+    "Num": 36,
+    "Nom": "AJQ",
+    "Strate": "Q",
+    "Grappe": "G13",
+    "Y": 265.0
+  },
+  {
+    "Num": 37,
+    "Nom": "AKQ",
+    "Strate": "Q",
+    "Grappe": "G11",
+    "Y": 468.0
+  },
+  {
+    "Num": 38,
+    "Nom": "ALQ",
+    "Strate": "Q",
+    "Grappe": "G11",
+    "Y": 3647.0
+  },
+  {
+    "Num": 39,
+    "Nom": "AMQ",
+    "Strate": "Q",
+    "Grappe": "G13",
+    "Y": 1844.0
+  },
+  {
+    "Num": 40,
+    "Nom": "ANQ",
+    "Strate": "Q",
+    "Grappe": "G14",
+    "Y": 1178.0
+  },
+  {
+    "Num": 41,
+    "Nom": "AOQ",
+    "Strate": "Q",
+    "Grappe": "G13",
+    "Y": 2384.0
+  },
+  {
+    "Num": 42,
+    "Nom": "APQ",
+    "Strate": "Q",
+    "Grappe": "G14",
+    "Y": 1071.0
+  },
+  {
+    "Num": 43,
+    "Nom": "AQQ",
+    "Strate": "Q",
+    "Grappe": "G13",
+    "Y": 4808.0
+  },
+  {
+    "Num": 44,
+    "Nom": "ARQ",
+    "Strate": "Q",
+    "Grappe": "G10",
+    "Y": 1851.0
+  },
+  {
+    "Num": 45,
+    "Nom": "ASQ",
+    "Strate": "Q",
+    "Grappe": "G14",
+    "Y": 979.0
+  },
+  {
+    "Num": 46,
+    "Nom": "ATQ",
+    "Strate": "Q",
+    "Grappe": "G11",
+    "Y": 1501.0
+  },
+  {
+    "Num": 47,
+    "Nom": "AUQ",
+    "Strate": "Q",
+    "Grappe": "G10",
+    "Y": 3501.0
+  },
+  {
+    "Num": 48,
+    "Nom": "AVQ",
+    "Strate": "Q",
+    "Grappe": "G11",
+    "Y": 1787.0
+  },
+  {
+    "Num": 49,
+    "Nom": "AWQ",
+    "Strate": "Q",
+    "Grappe": "G10",
+    "Y": 3099.0
+  },
+  {
+    "Num": 50,
+    "Nom": "AXQ",
+    "Strate": "Q",
+    "Grappe": "G12",
+    "Y": 978.0
+  },
+  {
+    "Num": 51,
+    "Nom": "AYQ",
+    "Strate": "Q",
+    "Grappe": "G13",
+    "Y": 1265.0
+  },
+  {
+    "Num": 52,
+    "Nom": "AZQ",
+    "Strate": "Q",
+    "Grappe": "G12",
+    "Y": 1670.0
+  },
+  {
+    "Num": 53,
+    "Nom": "AAAQ",
+    "Strate": "Q",
+    "Grappe": "G14",
+    "Y": 2409.0
+  },
+  {
+    "Num": 54,
+    "Nom": "AABQ",
+    "Strate": "Q",
+    "Grappe": "G14",
+    "Y": 1815.0
+  },
+  {
+    "Num": 55,
+    "Nom": "AACQ",
+    "Strate": "Q",
+    "Grappe": "G10",
+    "Y": 2927.0
+  },
+  {
+    "Num": 56,
+    "Nom": "AADQ",
+    "Strate": "Q",
+    "Grappe": "G11",
+    "Y": 562.0
+  },
+  {
+    "Num": 57,
+    "Nom": "AAEQ",
+    "Strate": "Q",
+    "Grappe": "G14",
+    "Y": 1319.0
+  },
+  {
+    "Num": 58,
+    "Nom": "AAFQ",
+    "Strate": "Q",
+    "Grappe": "G12",
+    "Y": 4124.0
+  },
+  {
+    "Num": 59,
+    "Nom": "AAGQ",
+    "Strate": "Q",
+    "Grappe": "G11",
+    "Y": 1046.0
+  },
+  {
+    "Num": 60,
+    "Nom": "AAHQ",
+    "Strate": "Q",
+    "Grappe": "G12",
+    "Y": 2711.0
+  },
+  {
+    "Num": 61,
+    "Nom": "AAIQ",
+    "Strate": "Q",
+    "Grappe": "G12",
+    "Y": 1305.0
+  },
+  {
+    "Num": 62,
+    "Nom": "AAJT",
+    "Strate": "T",
+    "Grappe": "G20",
+    "Y": 1959.0
+  },
+  {
+    "Num": 63,
+    "Nom": "AAKT",
+    "Strate": "T",
+    "Grappe": "G21",
+    "Y": 2022.0
+  },
+  {
+    "Num": 64,
+    "Nom": "AALT",
+    "Strate": "T",
+    "Grappe": "G22",
+    "Y": 1691.0
+  },
+  {
+    "Num": 65,
+    "Nom": "AAMT",
+    "Strate": "T",
+    "Grappe": "G20",
+    "Y": 358.0
+  },
+  {
+    "Num": 66,
+    "Nom": "AANT",
+    "Strate": "T",
+    "Grappe": "G20",
+    "Y": 1630.0
+  },
+  {
+    "Num": 67,
+    "Nom": "AAOT",
+    "Strate": "T",
+    "Grappe": "G23",
+    "Y": 1800.0
+  },
+  {
+    "Num": 68,
+    "Nom": "AAPT",
+    "Strate": "T",
+    "Grappe": "G20",
+    "Y": 42.0
+  },
+  {
+    "Num": 69,
+    "Nom": "AAQT",
+    "Strate": "T",
+    "Grappe": "G23",
+    "Y": 552.0
+  },
+  {
+    "Num": 70,
+    "Nom": "AART",
+    "Strate": "T",
+    "Grappe": "G21",
+    "Y": 106.0
+  },
+  {
+    "Num": 71,
+    "Nom": "AAST",
+    "Strate": "T",
+    "Grappe": "G23",
+    "Y": 163.0
+  },
+  {
+    "Num": 72,
+    "Nom": "AATT",
+    "Strate": "T",
+    "Grappe": "G23",
+    "Y": 345.0
+  },
+  {
+    "Num": 73,
+    "Nom": "AAUT",
+    "Strate": "T",
+    "Grappe": "G21",
+    "Y": 1100.0
+  },
+  {
+    "Num": 74,
+    "Nom": "AAVT",
+    "Strate": "T",
+    "Grappe": "G20",
+    "Y": 217.0
+  },
+  {
+    "Num": 75,
+    "Nom": "AAWT",
+    "Strate": "T",
+    "Grappe": "G22",
+    "Y": 969.0
+  },
+  {
+    "Num": 76,
+    "Nom": "AAXT",
+    "Strate": "T",
+    "Grappe": "G20",
+    "Y": 680.0
+  },
+  {
+    "Num": 77,
+    "Nom": "AAYT",
+    "Strate": "T",
+    "Grappe": "G21",
+    "Y": 3278.0
+  },
+  {
+    "Num": 78,
+    "Nom": "AAZT",
+    "Strate": "T",
+    "Grappe": "G23",
+    "Y": 460.0
+  },
+  {
+    "Num": 79,
+    "Nom": "AAAAT",
+    "Strate": "T",
+    "Grappe": "G23",
+    "Y": 1053.0
+  },
+  {
+    "Num": 80,
+    "Nom": "AAABT",
+    "Strate": "T",
+    "Grappe": "G22",
+    "Y": 1568.0
+  },
+  {
+    "Num": 81,
+    "Nom": "AAACT",
+    "Strate": "T",
+    "Grappe": "G20",
+    "Y": 1557.0
+  },
+  {
+    "Num": 82,
+    "Nom": "AAADT",
+    "Strate": "T",
+    "Grappe": "G21",
+    "Y": 1101.0
+  },
+  {
+    "Num": 83,
+    "Nom": "AAAET",
+    "Strate": "T",
+    "Grappe": "G21",
+    "Y": 2570.0
+  },
+  {
+    "Num": 84,
+    "Nom": "AAAFT",
+    "Strate": "T",
+    "Grappe": "G22",
+    "Y": 429.0
+  },
+  {
+    "Num": 85,
+    "Nom": "AAAGT",
+    "Strate": "T",
+    "Grappe": "G23",
+    "Y": 1802.0
+  },
+  {
+    "Num": 86,
+    "Nom": "AAAHT",
+    "Strate": "T",
+    "Grappe": "G23",
+    "Y": 351.0
+  },
+  {
+    "Num": 87,
+    "Nom": "AAAIT",
+    "Strate": "T",
+    "Grappe": "G22",
+    "Y": 935.0
+  },
+  {
+    "Num": 88,
+    "Nom": "AAAJT",
+    "Strate": "T",
+    "Grappe": "G22",
+    "Y": 1743.0
+  },
+  {
+    "Num": 89,
+    "Nom": "AAAKT",
+    "Strate": "T",
+    "Grappe": "G22",
+    "Y": 296.0
+  },
+  {
+    "Num": 90,
+    "Nom": "AAALT",
+    "Strate": "T",
+    "Grappe": "G23",
+    "Y": 1281.0
+  },
+  {
+    "Num": 91,
+    "Nom": "AAAMT",
+    "Strate": "T",
+    "Grappe": "G21",
+    "Y": 2333.0
+  },
+  {
+    "Num": 92,
+    "Nom": "AAANR",
+    "Strate": "R",
+    "Grappe": "G36",
+    "Y": 1905.0
+  },
+  {
+    "Num": 93,
+    "Nom": "AAAOR",
+    "Strate": "R",
+    "Grappe": "G30",
+    "Y": 983.0
+  },
+  {
+    "Num": 94,
+    "Nom": "AAAPR",
+    "Strate": "R",
+    "Grappe": "G38",
+    "Y": 1239.0
+  },
+  {
+    "Num": 95,
+    "Nom": "AAAQR",
+    "Strate": "R",
+    "Grappe": "G35",
+    "Y": 469.0
+  },
+  {
+    "Num": 96,
+    "Nom": "AAARR",
+    "Strate": "R",
+    "Grappe": "G38",
+    "Y": 483.0
+  },
+  {
+    "Num": 97,
+    "Nom": "AAASR",
+    "Strate": "R",
+    "Grappe": "G31",
+    "Y": 1049.0
+  },
+  {
+    "Num": 98,
+    "Nom": "AAATR",
+    "Strate": "R",
+    "Grappe": "G30",
+    "Y": 2331.0
+  },
+  {
+    "Num": 99,
+    "Nom": "AAAUR",
+    "Strate": "R",
+    "Grappe": "G37",
+    "Y": 1772.0
+  },
+  {
+    "Num": 100,
+    "Nom": "AAAVR",
+    "Strate": "R",
+    "Grappe": "G32",
+    "Y": 2706.0
+  },
+  {
+    "Num": 101,
+    "Nom": "AAAWR",
+    "Strate": "R",
+    "Grappe": "G33",
+    "Y": 1425.0
+  },
+  {
+    "Num": 102,
+    "Nom": "AAAXR",
+    "Strate": "R",
+    "Grappe": "G32",
+    "Y": 1709.0
+  },
+  {
+    "Num": 103,
+    "Nom": "AAAYR",
+    "Strate": "R",
+    "Grappe": "G38",
+    "Y": 2040.0
+  },
+  {
+    "Num": 104,
+    "Nom": "AAAZR",
+    "Strate": "R",
+    "Grappe": "G37",
+    "Y": 3952.0
+  },
+  {
+    "Num": 105,
+    "Nom": "AR",
+    "Strate": "R",
+    "Grappe": "G33",
+    "Y": 1234.0
+  },
+  {
+    "Num": 106,
+    "Nom": "BR",
+    "Strate": "R",
+    "Grappe": "G32",
+    "Y": 1370.0
+  },
+  {
+    "Num": 107,
+    "Nom": "CR",
+    "Strate": "R",
+    "Grappe": "G33",
+    "Y": 1895.0
+  },
+  {
+    "Num": 108,
+    "Nom": "DR",
+    "Strate": "R",
+    "Grappe": "G37",
+    "Y": 393.0
+  },
+  {
+    "Num": 109,
+    "Nom": "ER",
+    "Strate": "R",
+    "Grappe": "G32",
+    "Y": 242.0
+  },
+  {
+    "Num": 110,
+    "Nom": "FR",
+    "Strate": "R",
+    "Grappe": "G38",
+    "Y": 610.0
+  },
+  {
+    "Num": 111,
+    "Nom": "GR",
+    "Strate": "R",
+    "Grappe": "G37",
+    "Y": 1597.0
+  },
+  {
+    "Num": 112,
+    "Nom": "HR",
+    "Strate": "R",
+    "Grappe": "G31",
+    "Y": 2272.0
+  },
+  {
+    "Num": 113,
+    "Nom": "IR",
+    "Strate": "R",
+    "Grappe": "G30",
+    "Y": 133.0
+  },
+  {
+    "Num": 114,
+    "Nom": "JR",
+    "Strate": "R",
+    "Grappe": "G38",
+    "Y": 812.0
+  },
+  {
+    "Num": 115,
+    "Nom": "KR",
+    "Strate": "R",
+    "Grappe": "G30",
+    "Y": 702.0
+  },
+  {
+    "Num": 116,
+    "Nom": "LR",
+    "Strate": "R",
+    "Grappe": "G30",
+    "Y": 540.0
+  },
+  {
+    "Num": 117,
+    "Nom": "MR",
+    "Strate": "R",
+    "Grappe": "G34",
+    "Y": 2300.0
+  },
+  {
+    "Num": 118,
+    "Nom": "NR",
+    "Strate": "R",
+    "Grappe": "G38",
+    "Y": 976.0
+  },
+  {
+    "Num": 119,
+    "Nom": "OR",
+    "Strate": "R",
+    "Grappe": "G35",
+    "Y": 1411.0
+  },
+  {
+    "Num": 120,
+    "Nom": "PR",
+    "Strate": "R",
+    "Grappe": "G32",
+    "Y": 812.0
+  },
+  {
+    "Num": 121,
+    "Nom": "QR",
+    "Strate": "R",
+    "Grappe": "G30",
+    "Y": 2000.0
+  },
+  {
+    "Num": 122,
+    "Nom": "RR",
+    "Strate": "R",
+    "Grappe": "G37",
+    "Y": 132.0
+  },
+  {
+    "Num": 123,
+    "Nom": "SR",
+    "Strate": "R",
+    "Grappe": "G30",
+    "Y": 1331.0
+  },
+  {
+    "Num": 124,
+    "Nom": "TR",
+    "Strate": "R",
+    "Grappe": "G35",
+    "Y": 2995.0
+  },
+  {
+    "Num": 125,
+    "Nom": "UR",
+    "Strate": "R",
+    "Grappe": "G32",
+    "Y": 1002.0
+  },
+  {
+    "Num": 126,
+    "Nom": "VR",
+    "Strate": "R",
+    "Grappe": "G38",
+    "Y": 1439.0
+  },
+  {
+    "Num": 127,
+    "Nom": "WR",
+    "Strate": "R",
+    "Grappe": "G37",
+    "Y": 1632.0
+  },
+  {
+    "Num": 128,
+    "Nom": "XR",
+    "Strate": "R",
+    "Grappe": "G33",
+    "Y": 1751.0
+  },
+  {
+    "Num": 129,
+    "Nom": "YR",
+    "Strate": "R",
+    "Grappe": "G36",
+    "Y": 903.0
+  },
+  {
+    "Num": 130,
+    "Nom": "ZR",
+    "Strate": "R",
+    "Grappe": "G37",
+    "Y": 1255.0
+  },
+  {
+    "Num": 131,
+    "Nom": "AAR",
+    "Strate": "R",
+    "Grappe": "G37",
+    "Y": 1464.0
+  },
+  {
+    "Num": 132,
+    "Nom": "ABR",
+    "Strate": "R",
+    "Grappe": "G37",
+    "Y": 1497.0
+  },
+  {
+    "Num": 133,
+    "Nom": "ACR",
+    "Strate": "R",
+    "Grappe": "G33",
+    "Y": 1616.0
+  },
+  {
+    "Num": 134,
+    "Nom": "ADR",
+    "Strate": "R",
+    "Grappe": "G34",
+    "Y": 579.0
+  },
+  {
+    "Num": 135,
+    "Nom": "AER",
+    "Strate": "R",
+    "Grappe": "G33",
+    "Y": 8540.0
+  },
+  {
+    "Num": 136,
+    "Nom": "AFR",
+    "Strate": "R",
+    "Grappe": "G36",
+    "Y": 685.0
+  },
+  {
+    "Num": 137,
+    "Nom": "AGR",
+    "Strate": "R",
+    "Grappe": "G37",
+    "Y": 1649.0
+  },
+  {
+    "Num": 138,
+    "Nom": "AHR",
+    "Strate": "R",
+    "Grappe": "G33",
+    "Y": 775.0
+  },
+  {
+    "Num": 139,
+    "Nom": "AIR",
+    "Strate": "R",
+    "Grappe": "G33",
+    "Y": 699.0
+  },
+  {
+    "Num": 140,
+    "Nom": "AJR",
+    "Strate": "R",
+    "Grappe": "G30",
+    "Y": 8283.0
+  },
+  {
+    "Num": 141,
+    "Nom": "AKR",
+    "Strate": "R",
+    "Grappe": "G33",
+    "Y": 417.0
+  },
+  {
+    "Num": 142,
+    "Nom": "ALR",
+    "Strate": "R",
+    "Grappe": "G38",
+    "Y": 2110.0
+  },
+  {
+    "Num": 143,
+    "Nom": "AMR",
+    "Strate": "R",
+    "Grappe": "G37",
+    "Y": 2460.0
+  },
+  {
+    "Num": 144,
+    "Nom": "ANR",
+    "Strate": "R",
+    "Grappe": "G30",
+    "Y": 3045.0
+  },
+  {
+    "Num": 145,
+    "Nom": "AOR",
+    "Strate": "R",
+    "Grappe": "G30",
+    "Y": 2161.0
+  },
+  {
+    "Num": 146,
+    "Nom": "APR",
+    "Strate": "R",
+    "Grappe": "G34",
+    "Y": 2031.0
+  },
+  {
+    "Num": 147,
+    "Nom": "AQR",
+    "Strate": "R",
+    "Grappe": "G32",
+    "Y": 1811.0
+  },
+  {
+    "Num": 148,
+    "Nom": "ARR",
+    "Strate": "R",
+    "Grappe": "G33",
+    "Y": 4892.0
+  },
+  {
+    "Num": 149,
+    "Nom": "ASR",
+    "Strate": "R",
+    "Grappe": "G33",
+    "Y": 1480.0
+  },
+  {
+    "Num": 150,
+    "Nom": "ATS",
+    "Strate": "R",
+    "Grappe": "G30",
+    "Y": 3367.0
+  },
+  {
+    "Num": 151,
+    "Nom": "AUS",
+    "Strate": "R",
+    "Grappe": "G31",
+    "Y": 109.0
+  },
+  {
+    "Num": 152,
+    "Nom": "AVS",
+    "Strate": "R",
+    "Grappe": "G32",
+    "Y": 2786.0
+  },
+  {
+    "Num": 153,
+    "Nom": "AWS",
+    "Strate": "R",
+    "Grappe": "G30",
+    "Y": 7676.0
+  },
+  {
+    "Num": 154,
+    "Nom": "AXS",
+    "Strate": "R",
+    "Grappe": "G38",
+    "Y": 447.0
+  },
+  {
+    "Num": 155,
+    "Nom": "AYS",
+    "Strate": "R",
+    "Grappe": "G33",
+    "Y": 811.0
+  },
+  {
+    "Num": 156,
+    "Nom": "AZS",
+    "Strate": "R",
+    "Grappe": "G36",
+    "Y": 614.0
+  },
+  {
+    "Num": 157,
+    "Nom": "AAAS",
+    "Strate": "R",
+    "Grappe": "G32",
+    "Y": 1353.0
+  },
+  {
+    "Num": 158,
+    "Nom": "AABS",
+    "Strate": "R",
+    "Grappe": "G37",
+    "Y": 525.0
+  },
+  {
+    "Num": 159,
+    "Nom": "AACS",
+    "Strate": "R",
+    "Grappe": "G36",
+    "Y": 114.0
+  },
+  {
+    "Num": 160,
+    "Nom": "AADS",
+    "Strate": "R",
+    "Grappe": "G37",
+    "Y": 182.0
+  },
+  {
+    "Num": 161,
+    "Nom": "AAES",
+    "Strate": "R",
+    "Grappe": "G37",
+    "Y": 788.0
+  },
+  {
+    "Num": 162,
+    "Nom": "AAFS",
+    "Strate": "R",
+    "Grappe": "G32",
+    "Y": 2203.0
+  },
+  {
+    "Num": 163,
+    "Nom": "AAGS",
+    "Strate": "R",
+    "Grappe": "G37",
+    "Y": 1056.0
+  },
+  {
+    "Num": 164,
+    "Nom": "AAHS",
+    "Strate": "R",
+    "Grappe": "G31",
+    "Y": 4123.0
+  },
+  {
+    "Num": 165,
+    "Nom": "AAIS",
+    "Strate": "S",
+    "Grappe": "G42",
+    "Y": 1161.0
+  },
+  {
+    "Num": 166,
+    "Nom": "AAJS",
+    "Strate": "S",
+    "Grappe": "G41",
+    "Y": 4466.0
+  },
+  {
+    "Num": 167,
+    "Nom": "AAKS",
+    "Strate": "S",
+    "Grappe": "G41",
+    "Y": 2028.0
+  },
+  {
+    "Num": 168,
+    "Nom": "AALS",
+    "Strate": "S",
+    "Grappe": "G41",
+    "Y": 395.0
+  },
+  {
+    "Num": 169,
+    "Nom": "AAMS",
+    "Strate": "S",
+    "Grappe": "G40",
+    "Y": 4461.0
+  },
+  {
+    "Num": 170,
+    "Nom": "AANS",
+    "Strate": "S",
+    "Grappe": "G41",
+    "Y": 1792.0
+  },
+  {
+    "Num": 171,
+    "Nom": "AAOS",
+    "Strate": "S",
+    "Grappe": "G40",
+    "Y": 1583.0
+  },
+  {
+    "Num": 172,
+    "Nom": "AAPS",
+    "Strate": "S",
+    "Grappe": "G41",
+    "Y": 1068.0
+  },
+  {
+    "Num": 173,
+    "Nom": "AAQS",
+    "Strate": "S",
+    "Grappe": "G41",
+    "Y": 2535.0
+  },
+  {
+    "Num": 174,
+    "Nom": "AARS",
+    "Strate": "S",
+    "Grappe": "G41",
+    "Y": 1576.0
+  },
+  {
+    "Num": 175,
+    "Nom": "AASS",
+    "Strate": "S",
+    "Grappe": "G41",
+    "Y": 2327.0
+  },
+  {
+    "Num": 176,
+    "Nom": "AATS",
+    "Strate": "S",
+    "Grappe": "G42",
+    "Y": 645.0
+  },
+  {
+    "Num": 177,
+    "Nom": "AAUS",
+    "Strate": "S",
+    "Grappe": "G41",
+    "Y": 1677.0
+  },
+  {
+    "Num": 178,
+    "Nom": "AAVS",
+    "Strate": "S",
+    "Grappe": "G41",
+    "Y": 908.0
+  },
+  {
+    "Num": 179,
+    "Nom": "AAWS",
+    "Strate": "S",
+    "Grappe": "G40",
+    "Y": 2277.0
+  },
+  {
+    "Num": 180,
+    "Nom": "AAXS",
+    "Strate": "S",
+    "Grappe": "G40",
+    "Y": 3033.0
+  },
+  {
+    "Num": 181,
+    "Nom": "AAYS",
+    "Strate": "S",
+    "Grappe": "G42",
+    "Y": 7398.0
+  },
+  {
+    "Num": 182,
+    "Nom": "AAZS",
+    "Strate": "S",
+    "Grappe": "G41",
+    "Y": 3604.0
+  },
+  {
+    "Num": 183,
+    "Nom": "AAAAS",
+    "Strate": "S",
+    "Grappe": "G41",
+    "Y": 869.0
+  },
+  {
+    "Num": 184,
+    "Nom": "AAABS",
+    "Strate": "S",
+    "Grappe": "G42",
+    "Y": 4824.0
+  },
+  {
+    "Num": 185,
+    "Nom": "AAACS",
+    "Strate": "S",
+    "Grappe": "G40",
+    "Y": 1794.0
+  },
+  {
+    "Num": 186,
+    "Nom": "AAADS",
+    "Strate": "S",
+    "Grappe": "G40",
+    "Y": 977.0
+  },
+  {
+    "Num": 187,
+    "Nom": "AAAES",
+    "Strate": "S",
+    "Grappe": "G40",
+    "Y": 2792.0
+  },
+  {
+    "Num": 188,
+    "Nom": "AAAFS",
+    "Strate": "S",
+    "Grappe": "G41",
+    "Y": 541.0
+  },
+  {
+    "Num": 189,
+    "Nom": "AAAGS",
+    "Strate": "S",
+    "Grappe": "G41",
+    "Y": 327.0
+  },
+  {
+    "Num": 190,
+    "Nom": "AAAHS",
+    "Strate": "S",
+    "Grappe": "G42",
+    "Y": 211.0
+  },
+  {
+    "Num": 191,
+    "Nom": "AAAIS",
+    "Strate": "S",
+    "Grappe": "G40",
+    "Y": 551.0
+  },
+  {
+    "Num": 192,
+    "Nom": "AAAJS",
+    "Strate": "S",
+    "Grappe": "G41",
+    "Y": 381.0
+  },
+  {
+    "Num": 193,
+    "Nom": "AAAKS",
+    "Strate": "S",
+    "Grappe": "G40",
+    "Y": 957.0
+  },
+  {
+    "Num": 194,
+    "Nom": "AAALS",
+    "Strate": "S",
+    "Grappe": "G41",
+    "Y": 448.0
+  },
+  {
+    "Num": 195,
+    "Nom": "AAAMS",
+    "Strate": "S",
+    "Grappe": "G41",
+    "Y": 103.0
+  },
+  {
+    "Num": 196,
+    "Nom": "AAANS",
+    "Strate": "S",
+    "Grappe": "G41",
+    "Y": 178.0
+  },
+  {
+    "Num": 197,
+    "Nom": "AAAOS",
+    "Strate": "S",
+    "Grappe": "G41",
+    "Y": 333.0
+  },
+  {
+    "Num": 198,
+    "Nom": "AAAPS",
+    "Strate": "S",
+    "Grappe": "G42",
+    "Y": 164.0
+  },
+  {
+    "Num": 199,
+    "Nom": "AAAQS",
+    "Strate": "S",
+    "Grappe": "G41",
+    "Y": 268.0
+  },
+  {
+    "Num": 200,
+    "Nom": "AAARS",
+    "Strate": "S",
+    "Grappe": "G42",
+    "Y": 9.0
+  },
+  {
+    "Num": 201,
+    "Nom": "AAASS",
+    "Strate": "S",
+    "Grappe": "G41",
+    "Y": 530.0
+  },
+  {
+    "Num": 202,
+    "Nom": "AAATS",
+    "Strate": "S",
+    "Grappe": "G41",
+    "Y": 119.0
+  },
+  {
+    "Num": 203,
+    "Nom": "AAAUS",
+    "Strate": "S",
+    "Grappe": "G40",
+    "Y": 453.0
+  },
+  {
+    "Num": 204,
+    "Nom": "AAAVS",
+    "Strate": "S",
+    "Grappe": "G42",
+    "Y": 1457.0
+  },
+  {
+    "Num": 205,
+    "Nom": "AAAWS",
+    "Strate": "S",
+    "Grappe": "G40",
+    "Y": 477.0
+  },
+  {
+    "Num": 206,
+    "Nom": "AAAXS",
+    "Strate": "S",
+    "Grappe": "G42",
+    "Y": 7024.0
+  },
+  {
+    "Num": 207,
+    "Nom": "AAAYS",
+    "Strate": "S",
+    "Grappe": "G40",
+    "Y": 8115.0
+  },
+  {
+    "Num": 208,
+    "Nom": "AAAZS",
+    "Strate": "S",
+    "Grappe": "G42",
+    "Y": 3484.0
+  },
+  {
+    "Num": 209,
+    "Nom": "DSABS",
+    "Strate": "S",
+    "Grappe": "G42",
+    "Y": 1828.0
+  }
+]
