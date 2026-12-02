@@ -1,4 +1,4 @@
-# Plateforme d’échantillonnage – Théorie des Sondages (ISE 2 ENEAM)
+# Plateforme d’échantillonnage – Théorie des Sondages
 
 Application web **Next.js + TypeScript + Tailwind CSS** (prête pour **Vercel**, sans base de données requise) permettant d'importer une base de sondage CSV (ou de charger la base exemple `csv_db_6` fournie), d'exécuter 6 plans d'échantillonnage avec ou sans remise, de calculer les estimateurs (Horvitz–Thompson / Hansen–Hurwitz), leurs variances, intervalles de confiance à 95 %, CV et effet de plan (*Deff*), et d'exporter l'échantillon en CSV.
 
